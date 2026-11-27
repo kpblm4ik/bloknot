@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Архивный блокнот</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <textarea id="pad" placeholder="Пиши сюда..."></textarea>
+  <script>
+    const pad = document.getElementById('pad');
+    pad.value = localStorage.getItem('note') || '';
+    pad.oninput = () => localStorage.setItem('note', pad.value);
+  </script>
+</body>
+</html>
+
