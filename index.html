@@ -9,6 +9,7 @@
 </head>
 <body>
   <textarea id="pad" placeholder="Пиши сюда..."></textarea>
+  <button onclick="saveTxt()">Скачать .txt</button>
   <script>
     const pad = document.getElementById('pad');
     pad.value = localStorage.getItem('note') || '';
