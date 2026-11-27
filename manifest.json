@@ -1,15 +1,11 @@
 {
   "name": "Блокнот",
   "short_name": "Блокнот",
-  "start_url": ".",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#121212",
   "theme_color": "#121212",
   "icons": [
-    {
-      "src": "https://kpblm4ik.github.io/bloknot/index.html",
-      "sizes": "512x512",
-      "type": "image/avif"
-    }
+    { "src": "IMG_20261127_221355.png", "sizes": "384x384", "type": "image/png" }
   ]
 }

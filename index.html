@@ -14,7 +14,12 @@
     const pad = document.getElementById('pad');
     pad.value = localStorage.getItem('note') || '';
     pad.oninput = () => localStorage.setItem('note', pad.value);
+    function saveTxt() {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([pad.value], {type: 'text/plain'}));
+      a.download = 'note.txt';
+      a.click();
+    }
   </script>
 </body>
 </html>
-
